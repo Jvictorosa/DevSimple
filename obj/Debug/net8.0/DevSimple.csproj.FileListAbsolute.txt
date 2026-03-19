@@ -139,3 +139,4 @@ C:\Users\joaov\source\repos\DevSimple\DevSimple\obj\Debug\net8.0\refint\DevSimpl
 C:\Users\joaov\source\repos\DevSimple\DevSimple\obj\Debug\net8.0\DevSimple.pdb
 C:\Users\joaov\source\repos\DevSimple\DevSimple\obj\Debug\net8.0\DevSimple.genruntimeconfig.cache
 C:\Users\joaov\source\repos\DevSimple\DevSimple\obj\Debug\net8.0\ref\DevSimple.dll
+C:\Users\joaov\source\repos\DevSimple\DevSimple\obj\Debug\net8.0\DevSimple.sourcelink.json
